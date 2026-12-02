@@ -1,6 +1,6 @@
 # CYEPRO — AI-Native Notification Engine
 
-> A production-grade notification decision engine that solves alert fatigue, message duplication, and time-sensitivity — with full explainability, user authentication, and a live dashboard UI. 
+> A production-grade notification decision engine that solves alert fatigue, message duplication, and time-sensitivity — with full explainability, user authentication, and a live dashboard UI. No
 
 ---
 
